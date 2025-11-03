@@ -1,0 +1,16 @@
+body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwjTbpaDbJkEVW7LpMdSMCLXjDx-DO59Zuug&s");
+    background-repeat: no-repeat;
+   font-family: "Arima", system-ui;
+}
+p {
+    color: rgb(245, 155, 218);
+}
+
+.cor {
+    color: rgb(231, 111, 203)
+}
+
+#corunica {
+    color:rgb(255, 115, 194);
+}
